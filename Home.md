@@ -13,8 +13,8 @@ By the end of the project, the following will be delivered to the ns-3 fd-net-de
 
 * the NetmapNetDevice to send and receive packet using the netmap primitives on an emulated real device and its support for flow control and BQL
 * EmuFdNetDeviceHelper extension to provide helper functions useful to set the netmap emulation mode
-* functional testing of the new device by ping a real host connected back-to-back with or without presence of traffic load
-* benchmark of the new device: comparison of the new device with the FdNetDevice in standard emulation mode in a real scenario of back-to-back of two ns-3 nodes; performance evaluation in term of throghput, rtt, qdisc backlog and dropping.
+* functional testing of the new device by ping a real host connected back-to-back through ethernet with or without presence of traffic load
+* benchmark of the new device: comparison of the new device with the FdNetDevice in standard emulation mode in a real scenario of back-to-back throught ethernet of two ns-3 nodes; performance evaluation in term of throghput, rtt, qdisc backlog and dropping.
 
 ## Software Requirments
 
