@@ -22,7 +22,7 @@ To explore the netmap emulation capabilities introduced in ns-3 is required a ne
 
 `git clone https://github.com/luigirizzo/netmap`
 
-In the local folder, the user run the _configure_ without driver addition to use netmap in _generic_ mode
+In the local folder, the user runs the _configure_ without driver addition to use netmap in _generic_ mode
 
 `./configure --no-drivers`
 
@@ -56,7 +56,7 @@ and the user can now use the netmap emulation features implemented in ns-3.
 
 ## Usage
 
-Before the use of the netmap emulation capabilities, the user must load the _netmap.ko_ kernel module generate in the previous step.
+Before the use of the netmap emulation capabilities, the user must load the _netmap.ko_ kernel module generated in the previous step.
 In the netmap local folder, the user can run
 
 `sudo insmode netmap.ko`
