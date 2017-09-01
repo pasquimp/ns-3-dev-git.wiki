@@ -59,7 +59,7 @@ and the user can now use the netmap emulation features implemented in ns-3.
 Before the use of the netmap emulation capabilities, the user must load the _netmap.ko_ kernel module generated in the previous step.
 In the netmap local folder, the user can run
 
-`sudo insmode netmap.ko`
+`sudo insmod netmap.ko`
 
 After the loading of the netmap module, the user can use the netmap related examples implemented in ns-3. For instance, after the proper configuration of the script (i.e., the interface name, the network address, mask and gateway), the user can run 
 
